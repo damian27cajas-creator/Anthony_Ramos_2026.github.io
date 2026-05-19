@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        UNIDAD EDUCATIVA FISCAL “LOS SHYRIS”
+    </title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* MENU */
+
+        header{
+            background:#990000;
+            padding:15px 40px;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .menu{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        .menu a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .menu a:hover{
+            color:#ffd166;
+        }
+
+        /* PORTADA */
+
+        .hero{
+
+            background-image:
+            linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url('https://scontent.fuio18-1.fna.fbcdn.net/v/t39.30808-6/502576239_1323148502483132_1291291297374540603_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=2a1932&_nc_ohc=Mc4RoiZnvr0Q7kNvwFjY9Pi&_nc_oc=Adq8TGUcd8GCsT9blIqB5BcGwodsDU6oKtL6BWfBQD5GyFNV5jYvERD2rrguE5vougg0vlr4bHvXSOjNPgsJlRRK&_nc_zt=23&_nc_ht=scontent.fuio18-1.fna&_nc_gid=UK6ikaxLx8UDtX2P-ifywA&_nc_ss=7b289&oh=00_Af6c1F-UJCWvfFHt7nmIyxWP_P4wQRSmUDuxd8rntVHdgQ&oe=6A01F632');
+
+            background-size:cover;
+            background-position:center;
+
+            color:white;
+            text-align:center;
+
+            padding:120px 20px;
+
+        }
+
+        .hero h1{
+            font-size:60px;
+            margin-bottom:20px;
+            text-shadow:3px 3px 10px black;
+        }
+
+        .hero p{
+            font-size:22px;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#c1121f;
+            color:white;
+            padding:15px 30px;
+            text-decoration:none;
+            border-radius:10px;
+            margin:10px;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#780000;
+        }
+
+        /* SECCIONES */
+
+        section{
+            padding:60px 8%;
+        }
+
+        h2{
+            text-align:center;
+            color:#990000;
+            margin-bottom:40px;
+            font-size:40px;
+        }
+
+        /* TARJETAS */
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            color:#990000;
+            margin-bottom:15px;
+        }
+
+        /* ESTUDIANTES */
+
+        .students{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+            gap:20px;
+        }
+
+        .student-card{
+            background:white;
+            border-radius:15px;
+            padding:20px;
+            text-align:center;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .student-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .student-card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+            border-radius:10px;
+            margin-bottom:15px;
+        }
+
+        .student-card h4{
+            color:#990000;
+            margin-bottom:10px;
+        }
+
+        /* TABLA */
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        table, th, td{
+            border:1px solid #ccc;
+        }
+
+        th{
+            background:#990000;
+            color:white;
+        }
+
+        th, td{
+            padding:15px;
+            text-align:center;
+        }
+
+        /* FORMULARIO */
+
+        form{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:15px;
+            margin-bottom:20px;
+            border-radius:10px;
+            border:1px solid #ccc;
+        }
+
+        button{
+            background:#990000;
+            color:white;
+            border:none;
+            padding:15px 25px;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#780000;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        footer a{
+            color:#ffd166;
+            text-decoration:none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                UNIDAD EDUCATIVA FISCAL “LOS SHYRIS”
+            </div>
+
+            <ul class="menu">
+
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#perfil">Perfiles</a></li>
+                <li><a href="#historial">Historial</a></li>
+                <li><a href="#salud">Salud</a></li>
+                <li><a href="#sanciones">Sanciones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- PORTADA -->
+
+    <section class="hero" id="inicio">
+
+        <h1>
+
+            UNIDAD EDUCATIVA FISCAL
+            <br>
+            “LOS SHYRIS”
+
+        </h1>
+
+        <p>
+
+            Plataforma educativa para seguimiento académico,
+            médico y disciplinario de estudiantes.
+
+        </p>
+
+        <a href="#" class="btn">
+            Iniciar Sesión
+        </a>
+
+        <a href="#" class="btn">
+            Registrarse
+        </a>
+
+    </section>
+
+    <!-- SERVICIOS INSTITUCIONALES -->
+
+<section id="servicios">
+
+    <h2>
+        Servicios Institucionales
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>
+                Educación de Calidad
+            </h3>
+
+            <p>
+                Formación académica moderna enfocada en el desarrollo
+                integral de los estudiantes.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                Historial Académico
+            </h3>
+
+            <p>
+                Consulta de calificaciones, asistencia,
+                rendimiento y progreso estudiantil.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                Información Médica
+            </h3>
+
+            <p>
+                Registro de alergias, enfermedades y datos médicos
+                importantes de cada estudiante.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                Control Disciplinario
+            </h3>
+
+            <p>
+                Seguimiento de sanciones, llamados de atención
+                y conducta estudiantil.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                Contacto y Soporte
+            </h3>
+
+            <p>
+                Atención rápida para estudiantes,
+                docentes y padres de familia.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                Seguimiento de Asistencia
+            </h3>
+
+            <p>
+                Control y visualización de asistencia
+                diaria de los estudiantes.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ESTUDIANTES -->
+
+    <section id="perfil">
+
+        <h2>
+            Nuestros Estudiantes
+        </h2>
+
+        <div class="students">
+
+            <!-- ESTUDIANTE 1 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'María Fernanda',
+        'Segundo Bachillerato',
+        '9.8',
+        '96%',
+        'Alergia a la penicilina',
+        'María López - 099999999',
+
+        '9.9',
+        '9.7',
+        '10',
+
+        'Asma',
+        'Penicilina',
+        'María López - 099999999',
+
+        'Llamado de atención',
+        '12/05/2026'
+
+        )">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4yDpXiM3DUNs_i4n72x12iNjzD_7R16LKBA&s">
+
+            <h4>María Fernanda</h4>
+
+            <p>Segundo Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 2 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Juan Pérez',
+        'Tercero Bachillerato',
+        '9.5',
+        '94%',
+        'Asma leve',
+        'Carlos Pérez - 098888888',
+
+        '9.3',
+        '9.4',
+        '9.8',
+
+        'Asma',
+        'Ninguna',
+        'Carlos Pérez - 098888888',
+
+        'Suspensión de 2 días',
+        '20/06/2026'
+
+        )">
+
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQGkB8m0C_MGLw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1696626530328?e=2147483647&v=beta&t=ON7gYUe8mHol-2xsCSHvcRs6S5QRJsGmZNddWwOqO2Q">
+
+            <h4>Juan Pérez</h4>
+
+            <p>Tercero Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 3 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Ana García',
+        'Primero Bachillerato',
+        '9.7',
+        '98%',
+        'Sin alergias',
+        'Laura García - 097777777',
+
+        '10',
+        '9.8',
+        '9.9',
+
+        'Ninguna',
+        'Ninguna',
+        'Laura García - 097777777',
+
+        'Ninguna',
+        'Sin sanciones'
+
+        )">
+
+            <img src="https://i.pinimg.com/736x/97/6c/96/976c966ae2722d2e51507ea7a7740f91.jpg">
+
+            <h4>Ana García</h4>
+
+            <p>Primero Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 4 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Carlos Ramírez',
+        'Segundo Bachillerato',
+        '9.4',
+        '95%',
+        'Migraña',
+        'Pedro Ramírez - 096666666',
+
+        '9.1',
+        '9.3',
+        '9.5',
+
+        'Migraña',
+        'Ibuprofeno',
+        'Pedro Ramírez - 096666666',
+
+        'Llamado de atención',
+        '15/04/2026'
+
+        )">
+
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQGW7UwyccwKEA/profile-displayphoto-shrink_200_200/B4DZTKt16hHAAY-/0/1738567803330?e=2147483647&v=beta&t=oD_dUQVxhrF9f0r1yxcKvMCdyTnIOlbTTohsje5SNmQ">
+
+            <h4>Carlos Ramírez</h4>
+
+            <p>Segundo Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 5 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Valeria Mendoza',
+        'Tercero Bachillerato',
+        '9.9',
+        '99%',
+        'Sin enfermedades',
+        'Andrea Mendoza - 095555555',
+
+        '10',
+        '10',
+        '10',
+
+        'Ninguna',
+        'Ninguna',
+        'Andrea Mendoza - 095555555',
+
+        'Ninguna',
+        'Sin sanciones'
+
+        )">
+
+            <img src="https://acorl.org.co/storage/resources/medicos/1020788632/tOaYc2b0t8AbMqTIrjVIQaV9gzaS99FrfN1mVTop.png">
+
+            <h4>Valeria Mendoza</h4>
+
+            <p>Tercero Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 6 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Luis Torres',
+        'Primero Bachillerato',
+        '9.1',
+        '91%',
+        'Alergia al polvo',
+        'Miguel Torres - 094444444',
+
+        '8.9',
+        '9.0',
+        '9.5',
+
+        'Rinitis',
+        'Polvo',
+        'Miguel Torres - 094444444',
+
+        'Suspensión verbal',
+        '01/03/2026'
+
+        )">
+
+            <img src="https://framerusercontent.com/images/Kq4CBEc4Yx25phu5d7VmtqKey6g.png?width=500&height=500">
+
+            <h4>Luis Torres</h4>
+
+            <p>Primero Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 7 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Camila Rojas',
+        'Segundo Bachillerato',
+        '9.6',
+        '97%',
+        'Sin enfermedades',
+        'Paola Rojas - 093333333',
+
+        '9.7',
+        '9.6',
+        '9.8',
+
+        'Ninguna',
+        'Ninguna',
+        'Paola Rojas - 093333333',
+
+        'Ninguna',
+        'Sin sanciones'
+
+        )">
+
+            <img src="https://media.licdn.com/dms/image/v2/D4E03AQEPhITLhELPkQ/profile-displayphoto-shrink_200_200/B4EZRx.G1yGcAc-/0/1737078894918?e=2147483647&v=beta&t=3uR4wiGrA0CazZLrXpXlKS_AKJwhEkPjz6sCGjRe8Bw">
+
+            <h4>Camila Rojas</h4>
+
+            <p>Segundo Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 8 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Diego Morales',
+        'Tercero Bachillerato',
+        '9.2',
+        '92%',
+        'Asma',
+        'José Morales - 092222222',
+
+        '9.0',
+        '9.1',
+        '9.7',
+
+        'Asma',
+        'Ninguna',
+        'José Morales - 092222222',
+
+        'Llamado de atención',
+        '18/07/2026'
+
+        )">
+
+            <img src="https://contents.bebee.com/users/id/HZZgX64d1997642c64/_avatar-eqSd9-400.png">
+
+            <h4>Diego Morales</h4>
+
+            <p>Tercero Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 9 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Sofía Herrera',
+        'Primero Bachillerato',
+        '9.8',
+        '99%',
+        'Sin alergias',
+        'Martha Herrera - 091111111',
+
+        '10',
+        '9.9',
+        '9.8',
+
+        'Ninguna',
+        'Ninguna',
+        'Martha Herrera - 091111111',
+
+        'Ninguna',
+        'Sin sanciones'
+
+        )">
+
+            <img src="https://www.shutterstock.com/image-photo/passport-picture-businesswoman-brown-hair-260nw-250775908.jpg">
+
+            <h4>Sofía Herrera</h4>
+
+            <p>Primero Bachillerato</p>
+
+        </div>
+
+        <!-- ESTUDIANTE 10 -->
+
+        <div class="student-card"
+
+        onclick="mostrarInformacion(
+
+        'Mateo Castillo',
+        'Segundo Bachillerato',
+        '9.3',
+        '93%',
+        'Migraña leve',
+        'Carlos Castillo - 090000000',
+
+        '9.2',
+        '9.3',
+        '9.4',
+
+        'Migraña',
+        'Ninguna',
+        'Carlos Castillo - 090000000',
+
+        'Advertencia escrita',
+        '30/08/2026'
+
+        )">
+
+            <img src="https://c.superprof.com/i/m/11837475/160/20220419122700/11837475.webp">
+
+            <h4>Mateo Castillo</h4>
+
+            <p>Segundo Bachillerato</p>
+
+        </div>
+
+        </div>
+
+        <br><br>
+
+        <!-- INFORMACIÓN -->
+
+        <div class="card" id="info-estudiante">
+
+            <h3 style="color:#990000; margin-bottom:20px;">
+                Selecciona un estudiante
+            </h3>
+
+            <p>
+                Haz clic en un estudiante para visualizar
+                toda su información.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORIAL -->
+
+    <section id="historial">
+
+        <h2>
+            Historial Académico
+        </h2>
+
+        <table id="tabla-academica">
+
+            <tr>
+
+                <th>Materia</th>
+                <th>Período</th>
+                <th>Calificación</th>
+
+            </tr>
+
+            <tr>
+
+                <td>Matemáticas</td>
+                <td>2026</td>
+                <td>0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Lengua y Literatura</td>
+                <td>2026</td>
+                <td>0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Programación</td>
+                <td>2026</td>
+                <td>0</td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- SALUD -->
+
+    <section id="salud">
+
+        <h2>
+            Información de Salud
+        </h2>
+
+        <div class="cards" id="salud-info">
+
+            <div class="card">
+
+                <h3>Enfermedades</h3>
+
+                <p>Selecciona un estudiante</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Alergias</h3>
+
+                <p>Selecciona un estudiante</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Emergencias</h3>
+
+                <p>Selecciona un estudiante</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SANCIONES -->
+
+    <section id="sanciones">
+
+        <h2>
+            Sanciones Disciplinarias
+        </h2>
+
+        <div class="card" id="sanciones-info">
+
+            <h3 style="color:#990000; margin-bottom:20px;">
+
+                Selecciona un estudiante
+
+            </h3>
+
+            <p>
+                Aquí aparecerán las sanciones disciplinarias.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section id="contacto">
+
+        <h2>
+            Contacto y Soporte
+        </h2>
+
+        <form>
+
+            <input
+            type="text"
+            placeholder="Nombre completo"
+            required>
+
+            <input
+            type="email"
+            placeholder="Correo electrónico"
+            required>
+
+            <textarea
+            rows="6"
+            placeholder="Escribe tu mensaje"></textarea>
+
+            <button type="submit">
+
+                Enviar Consulta
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Unidad Educativa Fiscal “Los Shyris”
+        </p>
+
+        <br>
+
+        <p>
+            Política de privacidad y manejo de datos personales y médicos.
+        </p>
+
+        <br>
+
+        <p>
+
+            Síguenos en:
+
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">YouTube</a>
+
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function mostrarInformacion(
+
+            nombre,
+            curso,
+            promedio,
+            asistencia,
+            salud,
+            emergencia,
+
+            matematicas,
+            literatura,
+            programacion,
+
+            enfermedad,
+            alergia,
+            emergenciaSalud,
+
+            sancion,
+            fechaSancion
+
+        ){
+
+            /* INFORMACIÓN GENERAL */
+
+            document.getElementById("info-estudiante").innerHTML = `
+
+                <h3 style="color:#990000; margin-bottom:20px; font-size:30px;">
+                    ${nombre}
+                </h3>
+
+                <p><strong>Curso:</strong> ${curso}</p>
+                <br>
+
+                <p><strong>Promedio Académico:</strong> ${promedio}</p>
+                <br>
+
+                <p><strong>Asistencia:</strong> ${asistencia}</p>
+                <br>
+
+                <p><strong>Información Médica:</strong> ${salud}</p>
+                <br>
+
+                <p><strong>Contacto de Emergencia:</strong> ${emergencia}</p>
+
+            `;
+
+
+            /* HISTORIAL */
+
+            document.getElementById("tabla-academica").innerHTML = `
+
+                <tr>
+
+                    <th>Materia</th>
+                    <th>Período</th>
+                    <th>Calificación</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Matemáticas</td>
+                    <td>2026</td>
+                    <td>${matematicas}</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Lengua y Literatura</td>
+                    <td>2026</td>
+                    <td>${literatura}</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Programación</td>
+                    <td>2026</td>
+                    <td>${programacion}</td>
+
+                </tr>
+
+            `;
+
+
+            /* SALUD */
+
+            document.getElementById("salud-info").innerHTML = `
+
+                <div class="card">
+
+                    <h3>Enfermedades</h3>
+
+                    <p>${enfermedad}</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Alergias</h3>
+
+                    <p>${alergia}</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Emergencias</h3>
+
+                    <p>${emergenciaSalud}</p>
+
+                </div>
+
+            `;
+
+
+            /* SANCIONES */
+
+            document.getElementById("sanciones-info").innerHTML = `
+
+                <h3 style="color:#990000; margin-bottom:20px;">
+
+                    Sanciones de ${nombre}
+
+                </h3>
+
+                <p>
+
+                    <strong>Tipo de sanción:</strong>
+                    ${sancion}
+
+                </p>
+
+                <br>
+
+                <p>
+
+                    <strong>Fecha:</strong>
+                    ${fechaSancion}
+
+                </p>
+
+            `;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+
+
+
+
